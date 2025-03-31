@@ -1,0 +1,13 @@
+name: PlayerJoin
+version: '${version}'
+main: fr.mathis_bruel.endorah.playerjoin.Main
+api-version: '1.20'
+author: Mathis Bruel
+website: https://www.endorah.net
+commands:
+    playerjoin:
+        description: "PlayerJoin command"
+        usage: "/playerjoin"
+        permission: "playerjoin.use"
+        permission-message: "You don't have the permission to use this command"
+        aliases: [pj]
